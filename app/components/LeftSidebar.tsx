@@ -2,7 +2,7 @@ import React from 'react';
 
 const LeftSidebar = () => {
   return (
-    <div className="sticky top-[56px] h-[calc(100vh-56px)] w-[22.5rem] overflow-y-auto px-2 py-3">
+    <div className="sticky top-[56px] h-[calc(100vh-56px)] w-full md:w-[22.5rem] overflow-y-auto px-2 py-3 hidden md:block">
       <ul className="text-black dark:text-gray-200">
         <li className="justify-content mb-2 flex h-12 cursor-pointer items-center space-x-2 rounded-md p-2 hover:bg-gray-200 dark:hover:bg-neutral-800">
           <div>

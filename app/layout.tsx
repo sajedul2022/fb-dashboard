@@ -21,7 +21,7 @@ export default function RootLayout({
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css"
         />
       </head>
-      <body className="bg-[#f0f2f5] dark:bg-[#18191A]">
+      <body className="bg-[#f0f2f5] dark:bg-[#18191A] min-h-screen w-full text-base md:text-[16px]">
         {children}
       </body>
     </html>

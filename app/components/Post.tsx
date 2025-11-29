@@ -14,7 +14,6 @@ const reactionEmojis = [
   { label: "Care", icon: "🥰", color: "bg-yellow-400" },
   { label: "Haha", icon: "😆", color: "bg-yellow-400" },
   { label: "Wow", icon: "😮", color: "bg-yellow-400" },
-  { label: "Sad", icon: "😢", color: "bg-blue-400" },
   { label: "Angry", icon: "😡", color: "bg-red-700" },
 ];
 
@@ -24,7 +23,7 @@ const Post: React.FC<IProps> = (props) => {
   const [showReactions, setShowReactions] = useState(false);
 
   return (
-    <div className="h-auto w-full rounded-md bg-white shadow dark:bg-neutral-800">
+    <div className="h-auto w-full rounded-md bg-white shadow dark:bg-neutral-800 mb-2">
       <div className="flex items-center space-x-2 p-2.5 px-4">
         {user.dp ? (
           <Image
@@ -63,7 +62,7 @@ const Post: React.FC<IProps> = (props) => {
         </div>
       ) : null}
       {post.image ? (
-        <div className="h-76 max-h-100 w-full">
+        <div className="h-76 max-h-100 w-full overflow-hidden">
           <img
             src={post.image}
             alt="postImage"
@@ -108,7 +107,7 @@ const Post: React.FC<IProps> = (props) => {
             {/* Emoji Reaction Bar */}
             {showReactions && (
               <div
-                className="absolute bottom-10 left-1/2 z-10 flex -translate-x-1/2 items-center rounded-full bg-white px-2 py-1 shadow-lg border border-gray-200 dark:bg-neutral-800 dark:border-neutral-700"
+                className="absolute bottom-10 left-1/2 z-10 flex -translate-x-1/2 items-center rounded-full bg-white px-1 py-0.5 shadow-lg border border-gray-200 dark:bg-neutral-800 dark:border-neutral-700"
                 onMouseEnter={() => setShowReactions(true)}
                 onMouseLeave={() => setShowReactions(false)}
                 style={{
@@ -119,8 +118,13 @@ const Post: React.FC<IProps> = (props) => {
                 {reactionEmojis.map((emoji) => (
                   <span
                     key={emoji.label}
-                    className={`mx-1 flex h-8 w-8 items-center justify-center rounded-full text-xl cursor-pointer ${emoji.color} transition-transform duration-150 hover:scale-125`}
+                    className={`mx-0.5 flex h-6 w-6 items-center justify-center rounded-full text-base cursor-pointer ${emoji.color} transition-transform duration-150 hover:scale-110`}
                     title={emoji.label}
+                    style={{
+                      minWidth: 24,
+                      minHeight: 24,
+                      fontSize: "1.1rem",
+                    }}
                   >
                     {emoji.icon}
                   </span>

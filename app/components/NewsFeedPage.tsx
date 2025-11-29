@@ -5,10 +5,10 @@ import PostContainer from "./PostContainer";
 
 const NewsFeedPage = () => {
   return (
-    <div className="m-auto w-170">
+    <div className="mx-auto w-full max-w-2xl px-2 md:px-0">
       <div className="mt-6 h-full w-full pb-5">
         {/* Story Section */}
-        <div className="h-50 my-6 flex w-full cursor-pointer items-center justify-center space-x-2 overflow-hidden">
+        <div className="h-50 my-6 flex w-full cursor-pointer items-center justify-center space-x-2 overflow-x-auto">
           <div
             className="relative h-48 w-28 rounded-xl shadow"
             style={{

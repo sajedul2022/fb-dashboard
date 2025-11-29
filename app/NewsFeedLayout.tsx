@@ -10,9 +10,9 @@ const NewsFeedLayout: React.FC<PropsWithChildren> = (props) => {
     <div className="flex min-h-full w-full flex-col">
       <Navbar />
       <MainContentContainer>
-        <div className="flex">
+        <div className="flex flex-col md:flex-row w-full">
           <LeftSidebar />
-          <div className="flex-1">{children}</div>
+          <div className="flex-1 min-w-0">{children}</div>
           <RightSidebar />
         </div>
       </MainContentContainer>

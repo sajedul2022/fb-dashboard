@@ -15,7 +15,9 @@ const PostContainer: React.FC<IProps> = (props) => {
       <div
         className={cn(
           'grid gap-2',
-          postsView === 'gridView' ? 'grid-cols-2' : 'grid-cols-1',
+          postsView === 'gridView'
+            ? 'grid-cols-1 sm:grid-cols-2'
+            : 'grid-cols-1',
         )}
       >
         {postsData.length ? (

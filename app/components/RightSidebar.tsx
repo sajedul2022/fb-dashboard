@@ -2,7 +2,7 @@ import React from 'react';
 
 const RightSidebar = () => {
   return (
-    <div className="sticky top-[56px] h-[calc(100vh-56px)] w-[22.5rem] overflow-y-auto px-2 py-3 pr-2">
+    <div className="sticky top-[56px] h-[calc(100vh-56px)] w-full md:w-[22.5rem] overflow-y-auto px-2 py-3 pr-2 hidden md:block">
       <div className="mb-2 w-full border-b-2 border-gray-300 pb-2 dark:border-neutral-700">
         <p className="mb-2 font-semibold text-black dark:text-gray-200">
           Your Pages

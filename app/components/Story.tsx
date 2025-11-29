@@ -1,4 +1,3 @@
- 
 import { IStory } from "../types/user";
 
 interface IProps {
@@ -10,7 +9,7 @@ const Story: React.FC<IProps> = (props) => {
   const { user } = story;
   return (
     <div
-      className="to relative h-48 w-28 cursor-pointer rounded-xl p-3 shadow"
+      className="to relative h-40 w-24 md:h-48 md:w-28 cursor-pointer rounded-xl p-2 md:p-3 shadow flex-shrink-0"
       style={{ backgroundImage: `url(${story.image})` }}
     >
       <div className="absolute">
