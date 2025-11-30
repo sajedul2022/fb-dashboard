@@ -107,7 +107,7 @@ const Post: React.FC<IProps> = (props) => {
             {/* Emoji Reaction Bar */}
             {showReactions && (
               <div
-                className="absolute bottom-10 left-1/2 z-10 flex -translate-x-1/2 items-center rounded-full bg-white px-1 py-0.5 shadow-lg border border-gray-200 dark:bg-neutral-800 dark:border-neutral-700"
+                className="absolute bottom-10 ml-5 left-1/2 z-10 flex -translate-x-1/2 items-center rounded-full bg-white px-1 py-0.5 shadow-lg border border-gray-200 dark:bg-neutral-800 dark:border-neutral-700"
                 onMouseEnter={() => setShowReactions(true)}
                 onMouseLeave={() => setShowReactions(false)}
                 style={{

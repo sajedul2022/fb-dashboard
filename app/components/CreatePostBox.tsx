@@ -9,35 +9,30 @@ const CreatePostBox = () => {
             alt="dp"
           />
         </div>
-        <input className="h-10 flex-grow rounded-full bg-gray-100 pl-5 text-left text-gray-500 hover:bg-gray-200 focus:bg-gray-300 focus:outline-none dark:bg-neutral-700 dark:text-gray-300 dark:hover:bg-neutral-600 dark:focus:bg-neutral-700" placeholder="What's on your mind, Sajedul?" />
+
+        <p className="py-2 text-xs sm:text-base grow rounded-full bg-gray-100 pl-2 sm:pl-5 text-left text-gray-500 hover:bg-gray-200 focus:bg-gray-300 focus:outline-none dark:bg-neutral-700 dark:text-gray-300 dark:hover:bg-neutral-600 dark:focus:bg-neutral-700">
+          What's on your mind, Sajedul?
+        </p>
+
+        <div className="-mb-1 flex space-x-3 text-sm font-thin">
+          <button className="flex h-8 flex-1 items-center justify-center space-x-2 rounded-md text-gray-600 hover:bg-gray-100 focus:bg-gray-200 focus:outline-none dark:text-gray-300 dark:hover:bg-neutral-700 dark:focus:bg-neutral-700">
+            <div>
+              <i className="fab fa-youtube text-red-600"></i>
+            </div>
+          </button>
+          <button className="flex h-8 flex-1 items-center justify-center space-x-2 rounded-md text-gray-600 hover:bg-gray-100 focus:bg-gray-200 focus:outline-none dark:text-gray-300 dark:hover:bg-neutral-700 dark:focus:bg-neutral-700">
+            <div>
+              <i className="fas fa-images text-green-600"></i>
+            </div>
+          </button>
+          <button className="flex h-8 flex-1 items-center justify-center space-x-2 rounded-md text-gray-600 hover:bg-gray-100 focus:bg-gray-200 focus:outline-none dark:text-gray-300 dark:hover:bg-neutral-700 dark:focus:bg-neutral-700">
+            <div>
+              <i className="far fa-smile text-yellow-600"></i>
+            </div>
+          </button>
+        </div>
       </div>
       {/* Buttons */}
-      <div className="-mb-1 flex space-x-3 text-sm font-thin">
-        <button className="flex h-8 flex-1 items-center justify-center space-x-2 rounded-md text-gray-600 hover:bg-gray-100 focus:bg-gray-200 focus:outline-none dark:text-gray-300 dark:hover:bg-neutral-700 dark:focus:bg-neutral-700">
-          <div>
-            <i className="fab fa-youtube text-red-600"></i>
-          </div>
-          <div>
-            <p className="font-semibold">Create</p>
-          </div>
-        </button>
-        <button className="flex h-8 flex-1 items-center justify-center space-x-2 rounded-md text-gray-600 hover:bg-gray-100 focus:bg-gray-200 focus:outline-none dark:text-gray-300 dark:hover:bg-neutral-700 dark:focus:bg-neutral-700">
-          <div>
-            <i className="fas fa-images text-green-600"></i>
-          </div>
-          <div>
-            <p className="font-semibold">Photos/Video</p>
-          </div>
-        </button>
-        <button className="flex h-8 flex-1 items-center justify-center space-x-2 rounded-md text-gray-600 hover:bg-gray-100 focus:bg-gray-200 focus:outline-none dark:text-gray-300 dark:hover:bg-neutral-700 dark:focus:bg-neutral-700">
-          <div>
-            <i className="far fa-smile text-yellow-600"></i>
-          </div>
-          <div>
-            <p className="font-semibold">Feeling/Activity</p>
-          </div>
-        </button>
-      </div>
     </div>
   );
 };

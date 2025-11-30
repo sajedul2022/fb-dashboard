@@ -44,11 +44,12 @@ const Navbar = () => {
             </div>
           </div>
         </div>
+
         {/* Center icone menu */}
-        <div className="col-span-3 items-center justify-center space-x-2 hidden md:flex">
+        <div className="col-span-3  items-center justify-center  hidden md:flex">
           {/* Home */}
           <Tooltip content="Home">
-            <div className="flex h-12 w-24 cursor-pointer items-center justify-center rounded-lg hover:bg-gray-100 dark:hover:bg-neutral-700">
+            <div className="flex h-12 w-16 cursor-pointer items-center justify-center rounded-lg hover:bg-gray-100 dark:hover:bg-neutral-700">
               <div className="relative flex h-auto w-14 items-center justify-center">
                 <div
                   className={`${
@@ -72,7 +73,7 @@ const Navbar = () => {
           </Tooltip>
           {/* Analytics Dashboard */}
           <Tooltip content="Analytics Dashboard">
-            <div className="flex h-12 w-24 cursor-pointer items-center justify-center rounded-lg hover:bg-gray-100 dark:hover:bg-neutral-700">
+            <div className="flex h-12 w-16 cursor-pointer items-center justify-center rounded-lg hover:bg-gray-100 dark:hover:bg-neutral-700">
               <div className="relative flex h-auto w-14 items-center justify-center">
                 <div
                   className={`${
@@ -95,7 +96,7 @@ const Navbar = () => {
           </Tooltip>
           {/* Watch */}
           <Tooltip content="Video">
-            <div className="flex h-12 w-24 cursor-pointer items-center justify-center rounded-lg hover:bg-gray-100 dark:hover:bg-neutral-700">
+            <div className="flex h-12 w-16 cursor-pointer items-center justify-center rounded-lg hover:bg-gray-100 dark:hover:bg-neutral-700">
               <div className="relative flex h-auto w-14 items-center justify-center">
                 <div className="absolute right-0 top-0 rounded-lg bg-red-500 px-1 text-xs font-bold text-white"></div>
                 <div
@@ -120,11 +121,13 @@ const Navbar = () => {
           </Tooltip>
           {/* Marketplace */}
           <Tooltip content="Marketplace">
-            <div className="flex h-12 w-24 cursor-pointer items-center justify-center rounded-lg hover:bg-gray-100 dark:hover:bg-neutral-700">
+            <div className="flex h-12 w-16 cursor-pointer items-center justify-center rounded-lg hover:bg-gray-100 dark:hover:bg-neutral-700">
               <div className="relative flex h-auto w-14 items-center justify-center">
                 <div
                   className={`${
-                    pathName === "marketplace" ? "text-primary" : "text-gray-400"
+                    pathName === "marketplace"
+                      ? "text-primary"
+                      : "text-gray-400"
                   }`}
                 >
                   <svg
@@ -143,7 +146,7 @@ const Navbar = () => {
           </Tooltip>
           {/* Group */}
           <Tooltip content="Group">
-            <div className="flex h-12 w-24 cursor-pointer items-center justify-center rounded-lg hover:bg-gray-100 dark:hover:bg-neutral-700">
+            <div className="flex h-12 w-16 cursor-pointer items-center justify-center rounded-lg hover:bg-gray-100 dark:hover:bg-neutral-700">
               <div className="relative flex h-auto w-14 items-center justify-center">
                 <div
                   className={`${
